@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "crunchbase",
+  "displayName": "Crunchbase",
+  "version": "1.0.0",
+  "description": "Research private companies, funding rounds, and investors using current Crunchbase data in your Antigravity conversations.",
+  "logo": "assets/crunchbase-icon-blue.png",
+  "suggestedPrompts": [
+    "Use Crunchbase to find Anthropic's latest funding round. Give the announcement date, round type, amount, and lead investors, and link to the Crunchbase source. Flag any undisclosed details."
+  ],
+  "author": {
+    "name": "Crunchbase"
+  },
+  "homepage": "https://data.crunchbase.com/docs/getting-started-with-mcp",
+  "repository": "https://github.com/crunchbase/crunchbase-antigravity-plugin",
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "crunchbase": {
+      "serverUrl": "https://mcp.crunchbase.com"
+    }
+  }
+}
